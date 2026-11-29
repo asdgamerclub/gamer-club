@@ -16,3 +16,85 @@ html{scroll-behavior:smooth}body{margin:0}.gc-hero{height:240dvh}.gc-hero-stage{
 .gc-gallery-invite a:hover{background:#318aff;color:white}
 .gc-gallery-invite-photo{background-image:linear-gradient(90deg,#0e1828aa,transparent 35%),url('https://d8j0ntlcm91z4.cloudfront.net/user_3MHy3Bu8YXZ5pOONRnridwlteOE/hf_20261119_110006_281465ee-758a-4329-9213-4c3232dea038.png');background-size:cover;background-position:center}
 @media(max-width:720px){.gc-gallery-invite{grid-template-columns:1fr}.gc-gallery-invite>div:first-child{padding:70px 24px}.gc-gallery-invite-photo{min-height:280px}.gc-gallery-invite h2{font-size:48px}}
+
+.gc-menu {
+  max-width: 1350px;
+  margin: auto;
+  padding: clamp(65px, 8vw, 110px) clamp(18px, 6vw, 90px);
+  scroll-margin-top: 16px;
+}
+
+.gc-menu h2 {
+  margin: 0 0 28px;
+  font-size: clamp(48px, 7vw, 84px);
+  font-weight: 950;
+  letter-spacing: -.075em;
+  line-height: .92;
+  text-transform: uppercase;
+}
+
+.gc-menu h3 {
+  margin: 0 0 16px;
+  color: #81b6ff;
+  font-size: clamp(17px, 2.2vw, 24px);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.gc-shot-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 128px), 1fr));
+  gap: clamp(9px, 1.2vw, 16px);
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.gc-shot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 8px 13px;
+  border: 1px solid #31405c;
+  background: radial-gradient(ellipse at 50% 35%, #1a2a40, #101a29 70%);
+  text-align: center;
+  font-weight: 700;
+  font-size: .9rem;
+  line-height: 1.25;
+}
+
+.gc-shot img {
+  width: min(100%, 83px);
+  height: auto;
+}
+
+.gc-site .gc-nav-menu-mobile {
+  display: none;
+}
+
+@media (max-width: 1000px) {
+  .gc-site .gc-nav-menu-mobile {
+    display: inline-flex;
+    margin-left: auto;
+    padding: 10px 4px;
+    align-items: center;
+    font-size: 13px;
+    font-weight: 700;
+  }
+  .gc-site .gc-nav {
+    gap: clamp(8px, 2vw, 24px);
+  }
+}
+
+@media (max-width: 360px) {
+  .gc-site .gc-brand {
+    gap: 6px;
+  }
+  .gc-site .gc-nav-join {
+    padding-inline: 8px;
+  }
+  .gc-site .gc-nav-join span {
+    display: none;
+  }
+}
